@@ -1,0 +1,239 @@
+{
+  "metadata": {
+    "version": "1.0",
+    "description": "精选热门旅游城市基础地理坐标、景点、参考消费与避坑攻略库（零外部 Key 时兜底，并可作为加分项 RAG 检索的基础数据源）",
+    "disclaimer": "票价与开放时间为常见公开参考值，实际出行前请以景区官方最新公告为准。"
+  },
+  "cities": {
+    "成都": {
+      "lat": 30.5728,
+      "lon": 104.0668,
+      "avg_daily_budget_cny": {"economy": 280, "standard": 520, "comfort": 950},
+      "transport_tips": "地铁覆盖核心景区，下载天府通或使用支付宝乘车码即可；去都江堰/青城山可从犀浦站坐城际动车（约20-30分钟，票价10元）。",
+      "food_highlights": ["火锅/串串香", "钟水饺与龙抄手", "蛋烘糕", "建设路/抚琴夜市小吃", "鹤鸣茶社盖碗茶"],
+      "pitfalls": ["锦里和宽窄巷子适合逛拍但不建议在主街高价买特产", "成都大熊猫繁育研究基地建议早7:30-8:30入园，中午熊猫大多在睡觉", "三星堆和成都博物馆需提前官方小程序预约，博物馆通常周一闭馆"],
+      "pois": [
+        {"name": "成都大熊猫繁育研究基地", "category": "自然/动物", "indoor": false, "ticket_cny": 55, "duration_h": 3.5, "monday_closed": false, "lat": 30.7335, "lon": 104.1456, "area": "成华区", "tip": "建议南门进西门出，上午最活跃"},
+        {"name": "宽窄巷子", "category": "人文/街区", "indoor": false, "ticket_cny": 0, "duration_h": 2.0, "monday_closed": false, "lat": 30.6637, "lon": 104.0531, "area": "青羊区", "tip": "可与人民公园连游"},
+        {"name": "人民公园（鹤鸣茶社）", "category": "休闲/民俗", "indoor": false, "ticket_cny": 0, "duration_h": 2.0, "monday_closed": false, "lat": 30.6562, "lon": 104.0574, "area": "青羊区", "tip": "体验老成都慢生活与盖碗茶"},
+        {"name": "武侯祠与锦里", "category": "历史/文化", "indoor": false, "ticket_cny": 50, "duration_h": 3.0, "monday_closed": false, "lat": 30.6462, "lon": 104.0488, "area": "武侯区", "tip": "红墙竹影拍照出片，傍晚逛锦里夜景"},
+        {"name": "杜甫草堂", "category": "历史/园林", "indoor": false, "ticket_cny": 50, "duration_h": 2.5, "monday_closed": false, "lat": 30.6596, "lon": 104.0285, "area": "青羊区", "tip": "环境清幽，适合人文爱好者"},
+        {"name": "成都博物馆", "category": "博物馆/室内", "indoor": true, "ticket_cny": 0, "duration_h": 2.5, "monday_closed": true, "lat": 30.6584, "lon": 104.0631, "area": "天府广场", "tip": "雨天极佳室内备选，周一闭馆需预约"},
+        {"name": "春熙路与太古里", "category": "商圈/现代", "indoor": true, "ticket_cny": 0, "duration_h": 2.5, "monday_closed": false, "lat": 30.6542, "lon": 104.0817, "area": "锦江区", "tip": "IFS爬墙熊猫打卡+夜间餐饮购物"},
+        {"name": "金沙遗址博物馆", "category": "博物馆/室内", "indoor": true, "ticket_cny": 70, "duration_h": 2.5, "monday_closed": true, "lat": 30.6815, "lon": 104.0124, "area": "青羊区", "tip": "古蜀文明太阳神鸟，雨天友好"}
+      ]
+    },
+    "杭州": {
+      "lat": 30.2741,
+      "lon": 120.1551,
+      "avg_daily_budget_cny": {"economy": 320, "standard": 580, "comfort": 1050},
+      "transport_tips": "西湖周边节假日极易堵车，强烈建议地铁（1号线龙翔桥站）+ 共享单车/步行；公交1314路等环湖线体验不错。",
+      "food_highlights": ["片儿川", "葱包桧", "龙井虾仁", "东坡肉", "定胜糕与杭帮素面"],
+      "pitfalls": ["西湖景区免费开放，但雷峰塔、灵隐寺飞来峰、三潭印月船票需单独购票", "灵隐寺需先买飞来峰门票（45元）再买香花券（30元）", "浙江省博物馆（之江馆）周一闭馆"],
+      "pois": [
+        {"name": "西湖风景名胜区（断桥-白堤-孤山）", "category": "自然/地标", "indoor": false, "ticket_cny": 0, "duration_h": 3.5, "monday_closed": false, "lat": 30.2587, "lon": 120.1516, "area": "西湖区", "tip": "清晨或傍晚游览人少景美"},
+        {"name": "灵隐寺与飞来峰", "category": "历史/宗教", "indoor": false, "ticket_cny": 75, "duration_h": 3.0, "monday_closed": false, "lat": 30.2408, "lon": 120.1014, "area": "西湖区", "tip": "建议早8点前到避开人流，可顺游法喜寺"},
+        {"name": "雷峰塔", "category": "历史/观景", "indoor": true, "ticket_cny": 40, "duration_h": 1.5, "monday_closed": false, "lat": 30.2314, "lon": 120.1489, "area": "西湖区", "tip": "登塔俯瞰西湖全景与日落"},
+        {"name": "西溪国家湿地公园", "category": "自然/生态", "indoor": false, "ticket_cny": 80, "duration_h": 3.5, "monday_closed": false, "lat": 30.2654, "lon": 120.0637, "area": "西湖区", "tip": "摇橹船体验感好"},
+        {"name": "河坊街与南宋御街", "category": "人文/街区", "indoor": false, "ticket_cny": 0, "duration_h": 2.0, "monday_closed": false, "lat": 30.2405, "lon": 120.1714, "area": "上城区", "tip": "晚上逛南宋御街更有氛围"},
+        {"name": "浙江省博物馆（之江馆）", "category": "博物馆/室内", "indoor": true, "ticket_cny": 0, "duration_h": 3.0, "monday_closed": true, "lat": 30.1436, "lon": 120.0942, "area": "之江文化中心", "tip": "雨天首选室内馆，周一闭馆"},
+        {"name": "中国丝绸博物馆", "category": "博物馆/室内", "indoor": true, "ticket_cny": 0, "duration_h": 2.0, "monday_closed": true, "lat": 30.2239, "lon": 120.1544, "area": "西湖区", "tip": "离雷峰塔较近，建筑出片且免费"}
+      ]
+    },
+    "西安": {
+      "lat": 34.3416,
+      "lon": 108.9398,
+      "avg_daily_budget_cny": {"economy": 260, "standard": 480, "comfort": 880},
+      "transport_tips": "市区景点靠地铁（2号线/3号线/4号线）非常方便；去兵马俑可坐地铁9号线至华清池站再转公交613/游5路。",
+      "food_highlights": ["肉夹馍", "羊肉泡馍", "油泼面/biangbiang面", "凉皮与冰峰", "洒金桥早市胡辣汤与甑糕"],
+      "pitfalls": ["陕西历史博物馆预约极其紧张，至少提前5天抢票，且周一闭馆", "兵马俑请认准正规官方讲解或语音导览，避开路边低价黑团", "回民街主街偏商业化，本地小吃推荐去洒金桥或大皮院"],
+      "pois": [
+        {"name": "秦始皇帝陵博物院（兵马俑）", "category": "历史/世界遗产", "indoor": true, "ticket_cny": 120, "duration_h": 4.0, "monday_closed": false, "lat": 34.3841, "lon": 109.2785, "area": "临潼区", "tip": "主坑在室内大棚，雨天可正常游览"},
+        {"name": "陕西历史博物馆", "category": "博物馆/室内", "indoor": true, "ticket_cny": 0, "duration_h": 3.0, "monday_closed": true, "lat": 34.2241, "lon": 108.9548, "area": "雁塔区", "tip": "免费需提前抢票，周一闭馆"},
+        {"name": "大雁塔与大唐不夜城", "category": "历史/夜景", "indoor": false, "ticket_cny": 0, "duration_h": 3.0, "monday_closed": false, "lat": 34.2185, "lon": 108.9642, "area": "雁塔区", "tip": "大唐不夜城建议19:00后亮灯游览"},
+        {"name": "西安城墙（永宁门）", "category": "历史/骑行", "indoor": false, "ticket_cny": 54, "duration_h": 2.5, "monday_closed": false, "lat": 34.2512, "lon": 108.9471, "area": "碑林区", "tip": "傍晚骑行看日落和城墙夜景最佳"},
+        {"name": "钟鼓楼与洒金桥", "category": "地标/美食", "indoor": false, "ticket_cny": 30, "duration_h": 2.5, "monday_closed": false, "lat": 34.2610, "lon": 108.9423, "area": "莲湖区", "tip": "钟楼可在开元商城观景台免费拍全景"},
+        {"name": "西安碑林博物馆", "category": "博物馆/室内", "indoor": true, "ticket_cny": 65, "duration_h": 2.0, "monday_closed": false, "lat": 34.2537, "lon": 108.9522, "area": "碑林区", "tip": "书法石刻文化圣地，紧邻城墙文昌门"}
+      ]
+    },
+    "北京": {
+      "lat": 39.9042,
+      "lon": 116.4074,
+      "avg_daily_budget_cny": {"economy": 350, "standard": 650, "comfort": 1200},
+      "transport_tips": "地铁网极发达，去八达岭长城可在北京北站/清河站乘高铁（约20-35分钟）。",
+      "food_highlights": ["北京烤鸭", "老北京铜锅涮肉", "炸酱面", "卤煮与炒肝", "护国寺小吃"],
+      "pitfalls": ["故宫、国家博物馆、天安门广场均须提前多天实名预约", "故宫与国博周一闭馆，规划行程务必避开周一", "天安门周边安检耗时较长，请预留充足时间并携带身份证"],
+      "pois": [
+        {"name": "故宫博物院", "category": "历史/世界遗产", "indoor": false, "ticket_cny": 60, "duration_h": 4.5, "monday_closed": true, "lat": 39.9163, "lon": 116.3972, "area": "东城区", "tip": "周一闭馆，提前7天20:00小程序抢票"},
+        {"name": "景山公园", "category": "园林/观景", "indoor": false, "ticket_cny": 2, "duration_h": 1.5, "monday_closed": false, "lat": 39.9255, "lon": 116.3969, "area": "西城区", "tip": "出故宫神武门对面即达，万春亭俯瞰故宫"},
+        {"name": "中国国家博物馆", "category": "博物馆/室内", "indoor": true, "ticket_cny": 0, "duration_h": 3.5, "monday_closed": true, "lat": 39.9055, "lon": 116.4015, "area": "东城区", "tip": "雨天极佳室内备选，周一闭馆"},
+        {"name": "天坛公园", "category": "历史/世界遗产", "indoor": false, "ticket_cny": 34, "duration_h": 2.5, "monday_closed": false, "lat": 39.8822, "lon": 116.4066, "area": "东城区", "tip": "买联票含祈年殿，祈年殿周一闭馆"},
+        {"name": "颐和园", "category": "历史/园林", "indoor": false, "ticket_cny": 30, "duration_h": 4.0, "monday_closed": false, "lat": 39.9999, "lon": 116.2755, "area": "海淀区", "tip": "新建宫门或北宫门入园路线经典"},
+        {"name": "什刹海与南锣鼓巷", "category": "胡同/夜景", "indoor": false, "ticket_cny": 0, "duration_h": 2.5, "monday_closed": false, "lat": 39.9403, "lon": 116.3863, "area": "西城区", "tip": "傍晚逛胡同、烟袋斜街"}
+      ]
+    },
+    "上海": {
+      "lat": 31.2304,
+      "lon": 121.4737,
+      "avg_daily_budget_cny": {"economy": 380, "standard": 680, "comfort": 1300},
+      "transport_tips": "地铁Metro大都会或支付宝扫码乘车极方便；浦东浦西跨江可体验2元轮渡（东金线）。",
+      "food_highlights": ["生煎包与小笼包", "本帮红烧肉", "葱油拌面", "排骨年糕", "武康路/安福路咖啡甜品"],
+      "pitfalls": ["外滩亮灯时间通常为19:00-22:00（冬季18:00），不要去太晚", "上海博物馆（人民广场馆/东馆）需预约且注意闭馆日（东馆周二闭馆、人民广场馆周一闭馆）"],
+      "pois": [
+        {"name": "外滩与南京路步行街", "category": "地标/夜景", "indoor": false, "ticket_cny": 0, "duration_h": 2.5, "monday_closed": false, "lat": 31.2400, "lon": 121.4906, "area": "黄浦区", "tip": "傍晚看万国建筑与陆家嘴灯光"},
+        {"name": "豫园与城隍庙", "category": "园林/民俗", "indoor": false, "ticket_cny": 40, "duration_h": 2.5, "monday_closed": true, "lat": 31.2272, "lon": 121.4921, "area": "黄浦区", "tip": "豫园内部周一闭馆，外围商城全天开放"},
+        {"name": "武康路与静安寺", "category": "Citywalk/建筑", "indoor": false, "ticket_cny": 0, "duration_h": 3.0, "monday_closed": false, "lat": 31.2063, "lon": 121.4375, "area": "徐汇/静安", "tip": "适合慢节奏梧桐区漫步"},
+        {"name": "上海博物馆", "category": "博物馆/室内", "indoor": true, "ticket_cny": 0, "duration_h": 3.0, "monday_closed": true, "lat": 31.2286, "lon": 121.4754, "area": "黄浦区", "tip": "雨天室内首选，青铜与书画馆极佳"},
+        {"name": "陆家嘴与上海中心观光厅", "category": "现代/地标", "indoor": true, "ticket_cny": 180, "duration_h": 2.0, "monday_closed": false, "lat": 31.2335, "lon": 121.5055, "area": "浦东新区", "tip": "雨天/雾天不建议登顶，可改逛朵云书院"},
+        {"name": "上海迪士尼度假区", "category": "主题乐园", "indoor": false, "ticket_cny": 475, "duration_h": 9.0, "monday_closed": false, "lat": 31.1434, "lon": 121.6580, "area": "浦东新区", "tip": "需单独安排一整天"}
+      ]
+    },
+    "重庆": {
+      "lat": 29.5630,
+      "lon": 106.5516,
+      "avg_daily_budget_cny": {"economy": 260, "standard": 480, "comfort": 880},
+      "transport_tips": "8D魔幻山城导航易晕，优先乘轨道交通（轻轨）并穿防滑舒适运动鞋；过江可坐长江索道或两江小渡。",
+      "food_highlights": ["老火锅", "重庆小面", "酸辣粉", "烤脑花", "冰汤圆与江湖菜"],
+      "pitfalls": ["洪崖洞千万不要相信所谓的“快速通道收费带路”，直接走11楼或1楼免费进出", "千厮门大桥视角拍洪崖洞全景最佳"],
+      "pois": [
+        {"name": "解放碑与八一好吃街", "category": "地标/美食", "indoor": false, "ticket_cny": 0, "duration_h": 2.0, "monday_closed": false, "lat": 29.5572, "lon": 106.5771, "area": "渝中区", "tip": "住宿选解放碑/观音桥附近最方便"},
+        {"name": "洪崖洞民俗风貌区", "category": "地标/夜景", "indoor": true, "ticket_cny": 0, "duration_h": 2.0, "monday_closed": false, "lat": 29.5623, "lon": 106.5790, "area": "渝中区", "tip": "19:30后亮灯，外观比内部更震撼"},
+        {"name": "李子坝轻轨穿楼", "category": "网红/交通", "indoor": false, "ticket_cny": 0, "duration_h": 1.0, "monday_closed": false, "lat": 29.5529, "lon": 106.5388, "area": "渝中区", "tip": "坐2号线亲身体验+下楼观景台打卡"},
+        {"name": "山城步道与十八梯", "category": "人文/步行", "indoor": false, "ticket_cny": 0, "duration_h": 2.5, "monday_closed": false, "lat": 29.5521, "lon": 106.5670, "area": "渝中区", "tip": "建议从上往下走更省腿力"},
+        {"name": "重庆中国三峡博物馆", "category": "博物馆/室内", "indoor": true, "ticket_cny": 0, "duration_h": 2.5, "monday_closed": true, "lat": 29.5646, "lon": 106.5508, "area": "渝中区", "tip": "对面即人民大礼堂，雨天必选，周一闭馆"}
+      ]
+    },
+    "厦门": {
+      "lat": 24.4798,
+      "lon": 118.0894,
+      "avg_daily_budget_cny": {"economy": 300, "standard": 560, "comfort": 1000},
+      "transport_tips": "去鼓浪屿必须通过官方“屿见厦门”提前买邮轮中心厦鼓码头船票（往返35元起），环岛路适合骑行。",
+      "food_highlights": ["沙茶面", "姜母鸭", "土笋冻", "海蛎煎", "花生汤与八市海鲜"],
+      "pitfalls": ["不要在码头听信拉客低价船票或高价海鲜排档", "厦门大学需提前通过官方公众号预约入校"],
+      "pois": [
+        {"name": "鼓浪屿", "category": "海岛/世界遗产", "indoor": false, "ticket_cny": 35, "duration_h": 6.0, "monday_closed": false, "lat": 24.4475, "lon": 118.0672, "area": "思明区", "tip": "穿舒服的鞋纯步行，日光岩+菽庄花园经典"},
+        {"name": "环岛路与曾厝垵", "category": "海滨/骑行", "indoor": false, "ticket_cny": 0, "duration_h": 3.0, "monday_closed": false, "lat": 24.4267, "lon": 118.1257, "area": "思明区", "tip": "黄厝沙滩看日出或白城沙滩看日落"},
+        {"name": "南普陀寺与沙坡尾", "category": "人文/文艺", "indoor": false, "ticket_cny": 0, "duration_h": 3.0, "monday_closed": false, "lat": 24.4418, "lon": 118.0968, "area": "思明区", "tip": "南普陀需免费预约，步行可达沙坡尾"},
+        {"name": "厦门园林植物园", "category": "自然/植物", "indoor": false, "ticket_cny": 30, "duration_h": 3.0, "monday_closed": false, "lat": 24.4489, "lon": 118.1016, "area": "思明区", "tip": "雨林世界喷雾与多肉植物区出片"},
+        {"name": "厦门市博物馆", "category": "博物馆/室内", "indoor": true, "ticket_cny": 0, "duration_h": 2.0, "monday_closed": true, "lat": 24.4878, "lon": 118.1015, "area": "思明区", "tip": "台风或雨天室内备选，周一闭馆"}
+      ]
+    },
+    "苏州": {
+      "lat": 31.2989,
+      "lon": 120.5853,
+      "avg_daily_budget_cny": {"economy": 280, "standard": 520, "comfort": 950},
+      "transport_tips": "古城区窄路易堵，强烈推荐地铁+步行；高铁苏州站离拙政园/平江路仅15分钟车程。",
+      "food_highlights": ["苏式汤面（枫镇大肉面/三虾面）", "松鼠桂鱼", "哑巴生煎", "蟹黄面", "桂花糖藕"],
+      "pitfalls": ["苏州博物馆本馆（贝聿铭设计）非常热门，需提前7天预约且周一闭馆", "园林不要一天连看超过2-3个，容易审美疲劳"],
+      "pois": [
+        {"name": "拙政园", "category": "园林/世界遗产", "indoor": false, "ticket_cny": 80, "duration_h": 2.5, "monday_closed": false, "lat": 31.3243, "lon": 120.6290, "area": "姑苏区", "tip": "建议清晨7:30开门第一批入园"},
+        {"name": "苏州博物馆（本馆）", "category": "博物馆/室内", "indoor": true, "ticket_cny": 0, "duration_h": 2.0, "monday_closed": true, "lat": 31.3237, "lon": 120.6283, "area": "姑苏区", "tip": "紧邻拙政园，雨天极佳，周一闭馆"},
+        {"name": "平江路历史街区", "category": "水乡/人文", "indoor": false, "ticket_cny": 0, "duration_h": 2.5, "monday_closed": false, "lat": 31.3168, "lon": 120.6317, "area": "姑苏区", "tip": "听评弹、坐手摇船，感受小桥流水"},
+        {"name": "虎丘山风景名胜区", "category": "历史/园林", "indoor": false, "ticket_cny": 70, "duration_h": 2.5, "monday_closed": false, "lat": 31.3396, "lon": 120.5754, "area": "姑苏区", "tip": "吴中第一名胜，剑池与虎丘塔"},
+        {"name": "七里山塘", "category": "水乡/夜景", "indoor": false, "ticket_cny": 0, "duration_h": 2.0, "monday_closed": false, "lat": 31.3176, "lon": 120.6063, "area": "姑苏区", "tip": "傍晚蓝调时刻亮灯最美"}
+      ]
+    },
+    "南京": {
+      "lat": 32.0603,
+      "lon": 118.7969,
+      "avg_daily_budget_cny": {"economy": 270, "standard": 490, "comfort": 900},
+      "transport_tips": "地铁极其便捷，钟山风景区内部有景区观光车串联明孝陵、美龄宫与中山陵。",
+      "food_highlights": ["盐水鸭与烤鸭", "鸭血粉丝汤", "锅贴与小笼包", "美龄粥", "梅花糕"],
+      "pitfalls": ["南京博物院、侵华日军南京大屠杀遇难同胞纪念馆、总统府均周一闭馆且需提前预约", "中山陵周一祭堂不开放"],
+      "pois": [
+        {"name": "钟山风景区（中山陵/明孝陵/音乐台）", "category": "历史/自然", "indoor": false, "ticket_cny": 70, "duration_h": 4.5, "monday_closed": false, "lat": 32.0626, "lon": 118.8482, "area": "玄武区", "tip": "中山陵免费需预约，明孝陵门票70元"},
+        {"name": "南京博物院", "category": "博物馆/室内", "indoor": true, "ticket_cny": 0, "duration_h": 3.5, "monday_closed": true, "lat": 32.0405, "lon": 118.8253, "area": "玄武区", "tip": "民国馆极受欢迎，雨天首选，周一闭馆"},
+        {"name": "夫子庙与老门东", "category": "人文/夜景", "indoor": false, "ticket_cny": 0, "duration_h": 3.0, "monday_closed": false, "lat": 32.0195, "lon": 118.7891, "area": "秦淮区", "tip": "逛吃推荐老门东，秦淮河夜景在夫子庙"},
+        {"name": "玄武湖与鸡鸣寺", "category": "自然/历史", "indoor": false, "ticket_cny": 10, "duration_h": 2.5, "monday_closed": false, "lat": 32.0617, "lon": 118.7960, "area": "玄武区", "tip": "可顺游明城墙解放门段"},
+        {"name": "南京总统府", "category": "历史/室内外", "indoor": true, "ticket_cny": 35, "duration_h": 2.0, "monday_closed": true, "lat": 32.0445, "lon": 118.7975, "area": "玄武区", "tip": "近代史地标，周一闭馆"}
+      ]
+    },
+    "长沙": {
+      "lat": 28.2282,
+      "lon": 112.9388,
+      "avg_daily_budget_cny": {"economy": 250, "standard": 460, "comfort": 850},
+      "transport_tips": "橘子洲、岳麓山、五一广场都在地铁2号线上，一条线串起主要景点。",
+      "food_highlights": ["臭豆腐与糖油粑粑", "辣椒炒肉与湘菜", "长沙米粉", "口味虾", "茶颜悦色"],
+      "pitfalls": ["湖南博物院（马王堆汉墓）周一闭馆且预约抢手", "橘子洲头小火车往返40元可节省大量体力"],
+      "pois": [
+        {"name": "岳麓山与岳麓书院", "category": "自然/历史", "indoor": false, "ticket_cny": 40, "duration_h": 3.5, "monday_closed": false, "lat": 28.1835, "lon": 112.9372, "area": "岳麓区", "tip": "岳麓山免费需预约，爱晚亭赏景"},
+        {"name": "橘子洲景区", "category": "地标/公园", "indoor": false, "ticket_cny": 0, "duration_h": 2.5, "monday_closed": false, "lat": 28.1749, "lon": 112.9614, "area": "岳麓区", "tip": "免费预约，地铁2号线橘子洲站直达"},
+        {"name": "湖南博物院", "category": "博物馆/室内", "indoor": true, "ticket_cny": 0, "duration_h": 3.0, "monday_closed": true, "lat": 28.2121, "lon": 112.9935, "area": "开福区", "tip": "辛追夫人与素纱单衣，雨天必去，周一闭馆"},
+        {"name": "五一广场与坡子街/超级文和友", "category": "商圈/美食", "indoor": true, "ticket_cny": 0, "duration_h": 3.0, "monday_closed": false, "lat": 28.1945, "lon": 112.9765, "area": "天心区", "tip": "夜生活与美食核心区"}
+      ]
+    },
+    "青岛": {
+      "lat": 36.0671,
+      "lon": 120.3826,
+      "avg_daily_budget_cny": {"economy": 290, "standard": 540, "comfort": 980},
+      "transport_tips": "老城区景点集中，地铁3号线串联栈桥、五四广场与奥帆中心；坡路多穿舒服的鞋。",
+      "food_highlights": ["辣炒蛤蜊", "鲅鱼水饺", "青岛原浆啤酒", "海肠捞饭", "海鲜蒸汽锅"],
+      "pitfalls": ["买海鲜加工务必提前问清计价单位（按斤还是按个）", "海边风大温差明显，建议随身带防风外套"],
+      "pois": [
+        {"name": "栈桥与圣弥厄尔教堂", "category": "地标/海滨", "indoor": false, "ticket_cny": 0, "duration_h": 2.0, "monday_closed": false, "lat": 36.0605, "lon": 120.3193, "area": "市南区", "tip": "冬季可在栈桥看海鸥"},
+        {"name": "八大关与第二海水浴场", "category": "建筑/海滨", "indoor": false, "ticket_cny": 0, "duration_h": 3.0, "monday_closed": false, "lat": 36.0512, "lon": 120.3471, "area": "市南区", "tip": "万国建筑群+花石楼"},
+        {"name": "信号山公园与大学路网红墙", "category": "观景/文艺", "indoor": false, "ticket_cny": 10, "duration_h": 2.0, "monday_closed": false, "lat": 36.0644, "lon": 120.3269, "area": "市南区", "tip": "俯瞰红瓦绿树碧海蓝天"},
+        {"name": "青岛啤酒博物馆", "category": "博物馆/室内", "indoor": true, "ticket_cny": 60, "duration_h": 2.0, "monday_closed": false, "lat": 36.0825, "lon": 120.3446, "area": "市北区", "tip": "雨天室内绝佳选择，门票含原浆品尝"},
+        {"name": "小麦岛与五四广场", "category": "海滨/夜景", "indoor": false, "ticket_cny": 0, "duration_h": 3.0, "monday_closed": false, "lat": 36.0558, "lon": 120.4227, "area": "崂山/市南", "tip": "小麦岛看日落，五四广场看灯光秀"}
+      ]
+    },
+    "三亚": {
+      "lat": 18.2528,
+      "lon": 109.5119,
+      "avg_daily_budget_cny": {"economy": 420, "standard": 780, "comfort": 1500},
+      "transport_tips": "景点分布较散（三亚湾/大东海/亚龙湾/海棠湾），租车自驾或网约车体验最好。",
+      "food_highlights": ["糟粕醋火锅", "椰子鸡", "清补凉", "后安粉", "海鲜大排档"],
+      "pitfalls": ["防晒霜高倍数必带", "潜水等水上项目选择正规景区或有资质俱乐部，注意低价二次消费陷阱"],
+      "pois": [
+        {"name": "蜈支洲岛", "category": "海岛/水上项目", "indoor": false, "ticket_cny": 144, "duration_h": 6.0, "monday_closed": false, "lat": 18.3133, "lon": 109.7634, "area": "海棠区", "tip": "水质清澈，门票含往返船票"},
+        {"name": "亚龙湾热带天堂森林公园", "category": "自然/热带雨林", "indoor": false, "ticket_cny": 158, "duration_h": 3.5, "monday_closed": false, "lat": 18.2345, "lon": 109.6478, "area": "吉阳区", "tip": "俯瞰亚龙湾全景，过江龙索桥"},
+        {"name": "南山文化旅游区", "category": "历史/地标", "indoor": false, "ticket_cny": 129, "duration_h": 4.0, "monday_closed": false, "lat": 18.2932, "lon": 109.2089, "area": "崖州区", "tip": "108米海上观音"},
+        {"name": "椰梦长廊", "category": "海滨/日落", "indoor": false, "ticket_cny": 0, "duration_h": 2.0, "monday_closed": false, "lat": 18.2683, "lon": 109.4614, "area": "天涯区", "tip": "傍晚看三亚最美日落"},
+        {"name": "三亚国际免税城", "category": "购物/室内", "indoor": true, "ticket_cny": 0, "duration_h": 3.0, "monday_closed": false, "lat": 18.3951, "lon": 109.7408, "area": "海棠区", "tip": "雨天或酷热午后的室内好去处"}
+      ]
+    },
+    "哈尔滨": {
+      "lat": 45.8038,
+      "lon": 126.5349,
+      "avg_daily_budget_cny": {"economy": 320, "standard": 600, "comfort": 1100},
+      "transport_tips": "冬季路面易结冰，务必穿防滑雪地靴；地铁1/2/3号线可直达中央大街、冰雪大世界与博物馆。",
+      "food_highlights": ["锅包肉", "铁锅炖大鹅", "马迭尔冰棍", "俄式西餐", "红肠与冻梨"],
+      "pitfalls": ["冬季户外手机极易低温关机，建议带暖宝宝贴手机背面与充电宝", "冰雪大世界仅冬季开放（通常12月中下旬至次年2月底），大滑梯需入园后预约"],
+      "pois": [
+        {"name": "中央大街与圣索菲亚教堂", "category": "建筑/地标", "indoor": false, "ticket_cny": 20, "duration_h": 3.0, "monday_closed": false, "lat": 45.7732, "lon": 126.6203, "area": "道里区", "tip": "索菲亚教堂夜景绝美，建筑艺术馆门票20元"},
+        {"name": "哈尔滨冰雪大世界", "category": "主题乐园/冬季", "indoor": false, "ticket_cny": 328, "duration_h": 4.5, "monday_closed": false, "lat": 45.7875, "lon": 126.5567, "area": "松北区", "tip": "建议下午15:00入园同时看日落与亮灯"},
+        {"name": "松花江冰雪嘉年华", "category": "冰雪/休闲", "indoor": false, "ticket_cny": 0, "duration_h": 2.0, "monday_closed": false, "lat": 45.7852, "lon": 126.6152, "area": "道里区", "tip": "免费入场，单项游玩收费"},
+        {"name": "黑龙江省博物馆", "category": "博物馆/室内", "indoor": true, "ticket_cny": 0, "duration_h": 2.5, "monday_closed": true, "lat": 45.7597, "lon": 126.6423, "area": "南岗区", "tip": "极寒天气室内取暖+涨知识，周一闭馆"}
+      ]
+    },
+    "大理": {
+      "lat": 25.6065,
+      "lon": 100.2676,
+      "avg_daily_budget_cny": {"economy": 280, "standard": 520, "comfort": 980},
+      "transport_tips": "洱海生态廊道（海西）禁止机动车，适合骑单车/电瓶车；海东适合包车或租车环游。",
+      "food_highlights": ["野生菌火锅（夏秋）", "酸辣鱼", "烤乳扇", "喜洲破酥粑粑", "饵丝"],
+      "pitfalls": ["紫外线极强，即使阴天也需墨镜与防晒", "早晚温差常超10°C，注意洋葱式穿衣"],
+      "pois": [
+        {"name": "大理古城", "category": "古镇/人文", "indoor": false, "ticket_cny": 0, "duration_h": 3.0, "monday_closed": false, "lat": 25.6948, "lon": 100.1636, "area": "大理市", "tip": "逛人民路与洋人街，夜晚氛围佳"},
+        {"name": "洱海生态廊道（龙龛码头-才村-S弯）", "category": "自然/骑行", "indoor": false, "ticket_cny": 0, "duration_h": 4.0, "monday_closed": false, "lat": 25.7365, "lon": 100.1869, "area": "海西", "tip": "龙龛码头看日出，潘溪S弯拍照"},
+        {"name": "喜洲古镇", "category": "古镇/田园", "indoor": false, "ticket_cny": 0, "duration_h": 3.0, "monday_closed": false, "lat": 25.8535, "lon": 100.1306, "area": "海西", "tip": "转角楼+麦田/稻田风光+扎染体验"},
+        {"name": "苍山地质公园（洗马潭/感通索道）", "category": "自然/登山", "indoor": false, "ticket_cny": 115, "duration_h": 4.0, "monday_closed": false, "lat": 25.6852, "lon": 100.1361, "area": "大理市", "tip": "风大时高空索道可能临时停运，出行前查天气"},
+        {"name": "大理州博物馆", "category": "博物馆/室内", "indoor": true, "ticket_cny": 0, "duration_h": 2.0, "monday_closed": true, "lat": 25.5912, "lon": 100.2286, "area": "下关", "tip": "雨天了解南诏大理国历史，周一闭馆"}
+      ]
+    },
+    "广州": {
+      "lat": 23.1291,
+      "lon": 113.2644,
+      "avg_daily_budget_cny": {"economy": 300, "standard": 560, "comfort": 1050},
+      "transport_tips": "地铁极其发达，老西关和珠江新城之间地铁20分钟直达。",
+      "food_highlights": ["广式早茶（虾饺/红米肠/凤爪）", "白切鸡与烧腊", "肠粉", "双皮奶与姜撞奶", "煲仔饭"],
+      "pitfalls": ["广东省博物馆和广州塔观光需提前预约", "广式早茶老字号周末需早去排号"],
+      "pois": [
+        {"name": "永庆坊与沙面岛", "category": "历史/Citywalk", "indoor": false, "ticket_cny": 0, "duration_h": 3.5, "monday_closed": false, "lat": 23.1128, "lon": 113.2414, "area": "荔湾区", "tip": "岭南骑楼+欧式历史建筑+粤剧艺术博物馆"},
+        {"name": "陈家祠", "category": "历史/室内外", "indoor": true, "ticket_cny": 10, "duration_h": 1.5, "monday_closed": false, "lat": 23.1257, "lon": 113.2454, "area": "荔湾区", "tip": "岭南建筑艺术瑰宝，雨天也可逛"},
+        {"name": "广东省博物馆", "category": "博物馆/室内", "indoor": true, "ticket_cny": 0, "duration_h": 3.0, "monday_closed": true, "lat": 23.1154, "lon": 113.3266, "area": "天河区", "tip": "位于花城广场，周一闭馆，雨天首选"},
+        {"name": "广州塔与珠江夜游", "category": "地标/夜景", "indoor": false, "ticket_cny": 150, "duration_h": 2.5, "monday_closed": false, "lat": 23.1064, "lon": 113.3245, "area": "海珠区", "tip": "海心桥或花城广场可免费拍小蛮腰全景"}
+      ]
+    }
+  }
+}
