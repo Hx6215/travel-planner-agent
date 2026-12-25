@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="zh-CN" data-theme="light">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>智能旅行规划助手 · Travel Planner Agent</title>
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>🧭</text></svg>" />
+  <link rel="stylesheet" href="/static/style.css?v=20261225" />
+</head>
+<body>
+  <div class="app">
+    <!-- 顶栏 -->
+    <header class="topbar">
+      <div class="brand">
+        <span class="brand-logo">🧭</span>
+        <div class="brand-text">
+          <h1>智能旅行规划助手</h1>
+          <p>工具调用 · 安全护栏 · 防幻觉</p>
+        </div>
+      </div>
+      <div class="topbar-actions">
+        <label class="field" title="切换 Prompt 版本（会清空当前对话）">
+          <span class="field-label">Prompt</span>
+          <select id="prompt-select" class="select"></select>
+        </label>
+        <button id="theme-toggle" class="icon-btn" title="切换深浅色主题">🌙</button>
+        <button id="clear-btn" class="btn btn-ghost" title="清空当前多轮对话">清空</button>
+      </div>
+    </header>
+
+    <div class="layout">
+      <!-- 主聊天区 -->
+      <main class="chat-panel">
+        <div class="messages" id="messages"></div>
+
+        <div class="composer-wrap">
+          <div class="composer">
+            <textarea id="input" rows="1" placeholder="输入你的旅行想法，例如：帮我规划成都3天行程，预算2000元……"></textarea>
+            <button id="send-btn" class="send-btn" title="发送">➤</button>
+          </div>
+          <p class="composer-hint">Enter 发送 · Shift+Enter 换行</p>
+        </div>
+      </main>
+
+      <!-- 右侧信息栏 -->
+      <aside class="sidebar">
+        <section class="card">
+          <div class="card-head">
+            <h2 class="card-title">🧳 精选攻略</h2>
+            <span class="card-sub">点击卡片，即刻生成专属行程</span>
+          </div>
+          <div class="guide-grid" id="guide-grid"></div>
+        </section>
+
+        <section class="card">
+          <h2 class="card-title">⚙️ 系统状态</h2>
+          <dl class="kv">
+            <div class="kv-row"><dt>运行模式</dt><dd><span id="mode-badge" class="badge">—</span></dd></div>
+            <div class="kv-row"><dt>模型</dt><dd id="model-name" class="mono">—</dd></div>
+            <div class="kv-row"><dt>Prompt 版本</dt><dd id="prompt-current" class="mono">—</dd></div>
+          </dl>
+          <div class="chips tools" id="tools-list"></div>
+        </section>
+      </aside>
+    </div>
+  </div>
+
+  <script src="/static/app.js?v=20261225"></script>
+</body>
+</html>
